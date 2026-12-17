@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 import { useEffect, useRef } from 'react';
-import type { Dispatch, PointerEvent as RPointerEvent } from 'react';
+import type { Dispatch, JSX, PointerEvent as RPointerEvent } from 'react';
 import { planBounds, rectSize, seatPoints, tableExtent, tableRadius } from './geometry';
 import type { Action } from './model';
 import { groupColor, initials } from './model';
