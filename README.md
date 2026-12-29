@@ -2,7 +2,7 @@
 
 # triclinium
 
-https://seatchart.org
+https://bell-kevin.github.io/triclinium/
 
 try-KLIN-ee-um
 
